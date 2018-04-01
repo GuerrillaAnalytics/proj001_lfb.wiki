@@ -11,5 +11,7 @@ In the root of the project is a convenience script called `get_data.sh`. Execute
 ## Preparing data for loading
 Some data is in Excel format and some data has slightly inconsistent naming. To prepare data for loading, we make the minimal changes necessary to the raw data files. Again, minimise these changes is a core [Guerrilla Analytics Principle](http://guerrilla-analytics.net/the-principles/).
 
-* save `./inputs/inp_002/01/formatted/data/SQL LFB Incident data from Jan2009 - Dec2012.xlsx` as `LFB Incident data from January 2009 to December 2012.csv`.
-* save `./inputs/inp_002/02/formatted/data/LFB Incident data from January 2013 to December 2016.xlsx` as `LFB Incident data from January 2013 to December 2016.csv`.
+* save `./inputs/inp_002/01/formatted/data/SQL LFB Incident data from Jan2009 - Dec2012.xlsx` 
+  * as `LFB Incident data from January 2009 to December 2012.csv`.
+* save `./inputs/inp_002/02/formatted/data/LFB Incident data from January 2013 to December 2016.xlsx` 
+  * as `LFB Incident data from January 2013 to December 2016.csv`.
