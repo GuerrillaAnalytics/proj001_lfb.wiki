@@ -7,6 +7,9 @@ You will need to install or have access to the following software to complete th
 ## Anaconda distribution of Python
 The [Anaconda Distribution of Python](https://anaconda.org/anaconda/python) will give you access to the Python libraries, Python environment and Jupyter Notebooks. 
 
+## nb_conda extension for Jupyter
+* install [nb_conda](https://github.com/Anaconda-Platform/nb_conda) using the `conda install` command so you can select your Python environments from Jupyter. 
+
 ## PostgreSQL database
 The [PostgreSQL](https://www.postgresql.org/) database is used as the datastore for this training. 
 
