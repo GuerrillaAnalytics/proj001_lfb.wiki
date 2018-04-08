@@ -39,11 +39,11 @@ A key principle with Guerrilla Analytics and proper Data _Science_ is that of re
 
 The root of the project contains an Anaconda environment definition file `environment.yml`. Execute the following command to enable this environment on your machine:
 
-* conda env create -f environment.yml
+* `conda env create -f environment.yml`
 
 
-### Note of creating the Anaconda Python environment
-The following commands were used to create the original environment.
+### Note on creating the Anaconda Python environment
+The following commands were used to create the original environment and export it to a file.
  
 * `conda create --no-default-packages -n proj001_lfb python=3.5`
   * note that the environment is given the same name as the project name ID. This is another 0 documentation convention to avoid confusion in a working environment where you may want many Anaconda environments. 
