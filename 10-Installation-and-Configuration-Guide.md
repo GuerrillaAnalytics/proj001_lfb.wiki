@@ -33,3 +33,26 @@ Some of the [Unofficial Extensions for Jupyter](https://jupyter-contrib-nbextens
 
 ## PostgreSQL
 * Set up a .pgpass password file as described [here](https://blog.sleeplessbeastie.eu/2014/03/23/how-to-non-interactively-provide-password-for-the-postgresql-interactive-terminal/) or use an alternative connection method that allows you to avoid writing database credentials into your code.
+
+## Anaconda Python environment
+A key principle with Guerrilla Analytics and proper Data _Science_ is that of reproducibility. To that end, you should be able to reproduce your coding environment (Python version and associated package versions).
+
+The root of the project contains an Anaconda environment definition file `environment.yml`. Execute the following command to enable this environment on your machine:
+
+* conda env create -f environment.yml
+
+
+### Note of creating the Anaconda Python environment
+The following commands were used to create the original environment.
+ 
+* `conda create --no-default-packages -n proj001_lfb python=3.5`
+  * note that the environment is given the same name as the project name ID. This is another 0 documentation convention to avoid confusion in a working environment where you may want many Anaconda environments. 
+  * note that the environment is created as a bare bones `--no-default-packages` environment to keep size and bloat to a minimum. 
+* `source activate proj001_lfb`
+  * this activates the environment just created 
+* `conda install ipykernel`
+  * this allows Jupyter to see the environment you have defined. Note, if you have not activated the correct environment in Jupyter, you will probably see an error `ImportError: No module named... `.
+* `conda install -y psycopg2 sqlalchemy pandas seaborn numpy matplotlib`
+  * this installs all packages that the project depends on
+* `conda env export -f environment.yml` 
+  * this exports the environment definition into a file so it can be re-imported by other project contributors
